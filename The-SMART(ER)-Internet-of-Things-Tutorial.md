@@ -31,6 +31,9 @@ First try the existing examples `examples/dev/button-hal` and `examples/dev/leds
 
 NB: the documentation on Contiki-NG processes and events can come handy: [doc:processes]
 
+**Exercise: Modify Hello World**
+
+
 # Contiki-NG tools
 
 We will now look into a number of tools provided by Contiki-NG:
