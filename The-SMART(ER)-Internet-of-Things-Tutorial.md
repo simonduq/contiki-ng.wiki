@@ -31,13 +31,7 @@ First try the existing examples `examples/dev/button-hal` and `examples/dev/leds
 
 NB: the documentation on Contiki-NG processes and events can come handy: [doc:processes]
 
-**Exercise: Modify Hello World**
 
-The basic hello world program just prints 'Hello World' and then terminates. Your task is now to modify the program so that it forever prints our Hello World every 2 seconds.
-For this you need to use some Contiki constructs:
-* an "etimer" that you need to set and reset
-* you need to wait for an event (the event that the timer expires)
-Try to modify the hello world code and run it. Easiest is to compile to native.
 
 # Contiki-NG tools
 
@@ -82,6 +76,17 @@ Let's take a look at CoAP and LWM2M:
 **Exercise**
 
 Let's write our own CoAP resource, that returns the current button counter. Start from `examples/coap/coap-example-server/resources`, add your own resource and implement it. Test it simply from your local machine.
+
+# Preparation for Home Assignment
+
+**Exercise: Modify Hello World**
+
+The basic hello world program just prints 'Hello World' and then terminates. Your task is now to modify the program so that it forever prints our Hello World every 2 seconds.
+For this you need to use some Contiki constructs:
+* an "etimer" that you need to set and reset
+* you need to wait for an event (the event that the timer expires)
+
+Try to modify the hello world code and run it. Easiest is to compile to native.
 
 # Homework assignment
 
