@@ -88,7 +88,7 @@ For this you need to use some Contiki constructs:
 
 Try to modify the hello world code and run it. Easiest is to compile to native.
 
-You can look at the [documentation](https://github.com/contiki-ng/contiki-ng/wiki) in the Contiki wiki (Processes and events and [timers](https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-Timers)) or modify some example code.
+You can look at the [documentation](https://github.com/contiki-ng/contiki-ng/wiki) in the Contiki wiki ([Processes and events](https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-Timers) and [timers](https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-Timers)) or modify some example code.
 
 If you get totally stuck, email Thiemo
 
