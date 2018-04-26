@@ -42,7 +42,7 @@ We will now look into a number of tools provided by Contiki-NG:
 
 **Exercise**
 
-1. In `contiki/contiki-default-conf.h`, look for the configuration parameter that defines the routing table and neighbor table size.
+1. In `contiki-ng/os/contiki-default-conf.h`, look for the configuration parameter that defines the routing table and neighbor table size.
 Set their value to different values, and observe the effect on the firmware size.
 What happens if you set it to a large number, say, 100?
 2. Using the shell, find out the IPv6 address of your neighbors.
