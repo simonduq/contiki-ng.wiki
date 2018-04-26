@@ -88,6 +88,10 @@ For this you need to use some Contiki constructs:
 
 Try to modify the hello world code and run it. Easiest is to compile to native.
 
+You can look at the documentation in the wiki or modify some example code.
+
+If you get totally stuck, email Thiemo
+
 # Homework assignment
 
 As homework assignment, you will investigate end-to-end retransmissions in a lossy 6LoWPAN+RPL network.
