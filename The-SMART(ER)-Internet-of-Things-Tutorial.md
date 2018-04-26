@@ -82,13 +82,13 @@ Let's write our own CoAP resource, that returns the current button counter. Star
 **Exercise: Modify Hello World**
 
 The basic hello world program just prints 'Hello World' and then terminates. Your task is now to modify the program so that it forever prints our Hello World every 2 seconds.
-For this you need to use some Contiki constructs:
+For this you need to use some Contiki-NG constructs:
 * an "etimer" that you need to set and reset
 * you need to wait for an event (the event that the timer expires)
 
 Try to modify the hello world code and run it. Easiest is to compile to native.
 
-You can look at the [documentation](https://github.com/contiki-ng/contiki-ng/wiki) in the Contiki wiki ([Processes and events](https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-Timers) and [timers](https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-Timers)) or modify some example code.
+You can look at the [documentation](https://github.com/contiki-ng/contiki-ng/wiki) in the Contiki-NG wiki ([Processes and events](https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-Timers) and [timers](https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-Timers)) or modify some example code.
 
 If you get totally stuck, email Thiemo
 
