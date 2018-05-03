@@ -92,6 +92,11 @@ You can look at the [documentation](https://github.com/contiki-ng/contiki-ng/wik
 
 If you get totally stuck, email Thiemo
 
+**UDP Communication**
+
+It might also be very helpful to read the [UDP communication](https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-UDP-communication)
+
+
 # Homework assignment
 
 As homework assignment, you will investigate end-to-end retransmissions in a lossy 6LoWPAN+RPL network.
