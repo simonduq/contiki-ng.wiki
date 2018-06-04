@@ -58,10 +58,7 @@ We now turn our attention to the IPv6 stack:
 1. Ask a teammate to check their node's global IPv6 addresses, both link-local (starts in `fe80`) and global.
 Try pinging the node through both addresses.
 Do you see any difference? Can you explain?
-2. Let's now extend our button-LED counter example to now have the button trigger the LED on all neighbors in range.
-We will implement that over UDP.
-Take a look at the UDP API at [doc:udp-communication].
-
+2. Advanced: Let's now extend our button-LED counter example to now have the button trigger the LED on all neighbors in range. We will implement that over UDP. Take a look at the UDP API at [doc:udp-communication].
 Our protocol is simple: we use UDP port 6060, and the payload is one byte.
 To create a multicast address that all IPv6 nodes already listen to, use:
 ```
