@@ -28,6 +28,8 @@ Compile and flash your node.
 When you run a successful registration here you should see your device at the URL:
 http://leshan.eclipse.org
 
+Take note of your Device endpoint, e.g., `Contiki-NG-Zolertia4B0014B5EE9A`.
+
 # LWM2M with DTLS - Pre-shared keys
 DTLS is used to secure the communication with the registration server in LWM2M. Contiki-NG's LWM2M implementation supports using DTLS.
 
