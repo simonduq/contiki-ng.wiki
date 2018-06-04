@@ -50,7 +50,7 @@ Can you ping them?
 # Contiki-NG networking: IPv6 and RPL
 
 We now turn our attention to the IPv6 stack:
-* [IPv6 ping](https://github.com/contiki-ng/contiki-ng/wiki/Tutorial:-IPv6-ping)
+* [IPv6 ping](https://github.com/simonduq/contiki-ng/wiki/IPv6-Ping)
 * [RPL basics](https://github.com/contiki-ng/contiki-ng/wiki/Tutorial:-RPL)
 
 **Exercise**
