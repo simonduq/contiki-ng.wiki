@@ -69,8 +69,8 @@ uip_create_linklocal_allnodes_mcast(&allnodes_ipaddr);
 # Contiki-NG networking: upper layers
 
 Let's take a look at CoAP and LWM2M:
-* [CoAP](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-CoAP)
-* [LWM2M](https://github.com/contiki-ng/contiki-ng/wiki/Tutorial:-LWM2M-and-IPSO-Objects)
+* [CoAP server and client](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-CoAP)
+* [LWM2M and DTLS](https://github.com/contiki-ng/contiki-ng/wiki/Tutorial:-LWM2M-and-IPSO-Objects)
 
 **Exercise**
 
