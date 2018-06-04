@@ -2,27 +2,23 @@ We will now look at connecting to a secure network running RPL and link-layer se
 In the room, we are running another RPL network with IEEE 802.15.4 PAN-ID `0xABBC` and IPv6 prefix `fd02::1/64`.
 You will connect to this network, providing your node with connectivity to the Internet as well as to other nodes in the room.
 
-In this tutorial you will need to add link-layer security to your project-conf.h file. If you run the hello world example add a file "project-conf.h" in the same folder as the hello-world.c program - with the following content:
+In this tutorial you will add link-layer security to your `project-conf.h` file. If your project does not already have such a file, create a new one, in your project directory. In your `project-conf.h` file, add:
 
      #define LLSEC802154_CONF_ENABLED 1
 
 After that compile and flash the node.
 
-
-Default security level is 5 and the security key-mode is "Implicit key" - e.g. there is no key specified so the default key is just for all packets.
-
+Default security level is 5 and the security key-mode is "Implicit key", i.e., there is no key specified so the default key is just for all packets.
 
 First see if the node joins the border router or not. If it joins - you are lucky as the key is expected to be wrong at start. Using the shell you can set another correct key:
 
-    llsec
+    > llsec
     LLSEC level: 5, key-id-mode: 0, default key index: 0
-    llsec set-key 0 0123456789abcdef
+    > llsec set-key 0 0123456789abcdef
     Setting ASCII key.
     ...
 
 After a while the node should get into the RPL network as the key is now correct.
-
-
 
 ## Security level of 802.15.4
 
