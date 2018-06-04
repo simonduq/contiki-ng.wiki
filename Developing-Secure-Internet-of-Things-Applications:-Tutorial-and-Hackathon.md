@@ -55,7 +55,10 @@ We now turn our attention to the IPv6 stack:
 
 **Exercise**
 
-Let's now extend our button-LED counter example to now have the button trigger the LED on all neighbors in range.
+1. Ask a teammate to check their node's global IPv6 addresses, both link-local (starts in `fe80`) and global.
+Try pinging the node through both addresses.
+Do you see any difference? Can you explain?
+2. Let's now extend our button-LED counter example to now have the button trigger the LED on all neighbors in range.
 We will implement that over UDP.
 Take a look at the UDP API at [doc:udp-communication].
 
