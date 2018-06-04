@@ -1,4 +1,4 @@
-We will continue here from our example (see [tutorial:hello-world]) with shell enabled (see [tutorial:shell]). We will look at IPv6 communication (see [doc:ipv6]). Note that it is possible to ping even a native node: when running it with sufficient permissions (e.g. `sudo`), native nodes start a `tun` interface and can be pinged.
+We will continue here from our example with shell enabled (see [tutorial:shell]). We will look at IPv6 communication (see [doc:ipv6]). Note that it is possible to ping even a native node: when running it with sufficient permissions (e.g. `sudo`), native nodes start a `tun` interface and can be pinged.
 
 Here we look at ping between hardware nodes.
 Team up with someone, compile the project, and program your nodes.
