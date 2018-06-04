@@ -9,7 +9,10 @@ In this tutorial you will need to add link-layer security to your project-conf.h
 After that compile and flash the node.
 
 
-Default security level is 5.
+Default security level is 5 and the security key-mode is "Implicit key" - e.g. there is no key specified so the default key is just for all packets.
+
+
+## Security level of 802.15.4
 
 | Level  | Encryption     | Authentication | Description                                               |
 |--------|----------------|----------------|-----------------------------------------------------------|
@@ -21,4 +24,6 @@ Default security level is 5.
 | 0x05	 | AES-CCM-32	  | AES-CCM-32     | Data is encrypted. Data authenticity is validated.        |
 | 0x06	 | AES-CCM-64	  | AES-CCM-64     | Data is encrypted. Data authenticity is validated.        |
 | 0x07	 | AES-CCM-128    | AES-CCM-128    | Data is encrypted. Data authenticity is validated.        |
+
+
 
