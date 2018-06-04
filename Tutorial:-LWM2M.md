@@ -11,7 +11,7 @@ To set a different address, define `LWM2M_SERVER_ADDRESS` in the `project-conf.h
 Let us register with the demo server at Eclipse.
 Even through our nodes only run IPv6, our border router has a NAT64 translator, enabling IPv6 over IPv4 access points and to the IPv4 Internet.
 The IPv4 address of the Eclipse demo server is `5.39.83.206`.
-The NAT64-translated address is [64:ff9b::527:53ce].
+The NAT64-translated address is `[64:ff9b::527:53ce]`.
 Try pinging on your node to check NAT64 connectivity:
 ```bash
 > ping 64:ff9b::527:53ce
