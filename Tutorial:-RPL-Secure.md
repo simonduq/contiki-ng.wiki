@@ -12,6 +12,18 @@ After that compile and flash the node.
 Default security level is 5 and the security key-mode is "Implicit key" - e.g. there is no key specified so the default key is just for all packets.
 
 
+First see if the node joins the border router or not. If it joins - you are lucky as the key is expected to be wrong at start. Using the shell you can set another correct key:
+
+    llsec
+    LLSEC level: 5, key-id-mode: 0, default key index: 0
+    llsec set-key 0 0123456789abcdef
+    Setting ASCII key.
+    ...
+
+After a while the node should get into the RPL network as the key is now correct.
+
+
+
 ## Security level of 802.15.4
 
 | Level  | Encryption     | Authentication | Description                                               |
@@ -24,6 +36,5 @@ Default security level is 5 and the security key-mode is "Implicit key" - e.g. t
 | 0x05	 | AES-CCM-32	  | AES-CCM-32     | Data is encrypted. Data authenticity is validated.        |
 | 0x06	 | AES-CCM-64	  | AES-CCM-64     | Data is encrypted. Data authenticity is validated.        |
 | 0x07	 | AES-CCM-128    | AES-CCM-128    | Data is encrypted. Data authenticity is validated.        |
-
 
 
