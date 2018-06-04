@@ -1,38 +1,18 @@
 To make an application with LWM2M and IPSO Objects functionality you can start from the example: `examples/lwm2m-ipso-objects/example-ipso-objects.c`.
-Build this example for instance on the TI Sensortag, as follows:
-```bash
-$ make TARGET=srf06-cc26xx BOARD=sensortag/cc2650 example-ipso-objects
-```
+Build this example and program your device.
 
-Then, program your device with the firmware (see documentation of the platform you are using).
 After that your node will register with the default LWM2M server address: `fd00::1`.
 To set a different address, define `LWM2M_SERVER_ADDRESS` in the `project-conf.h` file:
 ```c
 #define LWM2M_SERVER_ADDRESS "coap://[fd00::1]"
 ```
 
-If you want to enable bootstrapping you can set the following flag:
+If you want to enable LWM2M bootstrapping you can set the following flag:
 ```c
 #define REGISTER_WITH_LWM2M_BOOTSTRAP_SERVER 1
 ```
 
-The node will then bootstrap via hardcoded server, and from there, obtain the server to actually register with.
-
-In order to get anything registered you will need to setup a 6LoWPAN network with a border-router on an prefix and interface address such as `fd00::1/64` (see [tutorial:rpl-br]).
-Then also make sure that your LWM2M server is started and is listening on this interface (the tun interface corresponding to the 6LoWPAN network).
-Another option is to set up a globally routable IPv6 network so that you can register with any IPv6 enabled LWM2M server.
-
-Assuming that you have set up a border router with the `fd00::1/64` address you should do the following:
-
-```bash
-$ wget https://hudson.eclipse.org/leshan/job/leshan/lastSuccessfulBuild/artifact/leshan-server-demo.jar
-$ java -jar ./leshan-server-demo.jar
-```
-
-This will setup the Leshan LWM2M server which makes it possible for your device to register (will work with the default registration address `fd00::1`).
-On OS-X you will need to add `-lh fd00::1` to make it bind to the correct interface.
-
-To access the demo server go to http://localhost:8080 and you should see the registration page of the Leshan server.
+The node will then bootstrap via hard-coded server, and from there, obtain the server to actually register with.
 
 ## Registering with global LWM2M server via NAT64
 If you like to register with the demo server at Eclipse you can change the registration address in the code to the NAT64 format. Note: this requires your 6LoWPAN border router to have a NAT64 running on the same network (so that the IPv6 address is converted into an IPv4 address). You can use the Jool NAT64 for that (see [doc:ip64]).
