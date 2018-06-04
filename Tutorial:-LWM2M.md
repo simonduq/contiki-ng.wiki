@@ -34,8 +34,6 @@ DTLS is used to secure the communication with the registration server in LWM2M. 
 First some small changes in the configuration is needed, add the following to the project-conf.h:
 
 ```c
-#define LWM2M_SERVER_ADDRESS "coaps://[fd00::1]"
-
 #define COAP_DTLS_PSK_DEFAULT_IDENTITY "Client_identity"
 #define COAP_DTLS_PSK_DEFAULT_KEY      "secretPSK"
 ```
@@ -50,7 +48,7 @@ $ make distclean
 Followed by:
 
 ```bash
-$ make TARGET=zoul BOARD=firefly-reva MAKE_WITH_DTLS=1 MAKE_COAP_DTLS_KEYSTORE=MAKE_COAP_DTLS_KEYSTORE_SIMPLE example-ipso-objects.upload
+$ make MAKE_WITH_DTLS=1 MAKE_COAP_DTLS_KEYSTORE=MAKE_COAP_DTLS_KEYSTORE_SIMPLE example-ipso-objects.upload
 ```
 
 If you did not already setup a Leshan server and a 6LoWPAN border-router, do that (description above) and
