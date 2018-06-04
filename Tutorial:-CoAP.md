@@ -1,4 +1,4 @@
-This tutorial will show you how to set up a Contiki-NG node that runs a CoAP server (see [doc:coap]).
+This tutorial will show you how to set up a Contiki-NG node that runs a CoAP server as well as a shell client (see [doc:coap]).
 
 Let us use the example under `examples/coap/coap-examples-server`.
 Compile it and program your device with it.
