@@ -1,0 +1,26 @@
+We will now look at connecting to a secure network running RPL and link-layer security.
+In the room, we are running another RPL network with IEEE 802.15.4 PAN-ID `0xABBC` and IPv6 prefix `fd02::1/64`.
+You will connect to this network, providing your node with connectivity to the Internet as well as to other nodes in the room.
+
+In this tutorial you will need to add link-layer security to your project-conf.h file. If you run the hello world example add a file "project-conf.h" in the same folder as the hello-world.c program - with the following content:
+
+     #define LLSEC802154_CONF_ENABLED 1
+
+After that compile and flash the node.
+
+
+Default security level is 5.
+
+
+0x00   | No security | | Data is not encrypted. Data authenticity is not validated.	
+0x01   | AES-CBC-MAC-32	| MIC-32	| Data is not encrypted. Data authenticity is validated.	
+0x02	AES-CBC-MAC-64	| MIC-64	| Data is not encrypted. Data authenticity is validated.	
+0x03	AES-CBC-MAC-128 | MIC-128	| Data is not encrypted. Data authenticity is validated.	
+0x04	AES-CTR		| ENC	| Data is encrypted. Data authenticity is not validated.	
+0x05	AES-CCM-32		AES-CCM-32	Data is encrypted. Data authenticity is validated.	
+0x06	AES-CCM-64		AES-CCM-64	Data is encrypted. Data authenticity is validated.	
+0x07	AES-CCM-128 
+AES-CCM-128   
+Data is encrypted. Data authenticity is validated.
+
+
