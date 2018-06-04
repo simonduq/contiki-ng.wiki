@@ -1,4 +1,4 @@
-This tutorial was built in the context of the SMART(ER) project: http://smarteredu.se.
+This tutorial is for the event "Developing Secure Internet of Things Applications".
 
 # Setup
 
