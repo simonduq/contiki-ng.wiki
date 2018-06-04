@@ -9,12 +9,22 @@ To set a different address, define `LWM2M_SERVER_ADDRESS` in the `project-conf.h
 
 ## Registering with global LWM2M server via NAT64
 Let us register with the demo server at Eclipse.
-Even through our nodes only run IPv6, our border router has a NAT64 translator, providing access to the IPv4 Internet as well.
-Set the LWM2M registration address using the NAT64 format:
+Even through our nodes only run IPv6, our border router has a NAT64 translator, enabling IPv6 over IPv4 access points and to the IPv4 Internet.
+The IPv4 address of the Eclipse demo server is `5.39.83.206`.
+The NAT64-translated address is [64:ff9b::527:53ce].
+Try pinging on your node to check NAT64 connectivity:
+```bash
+> ping 64:ff9b::527:53ce
+Pinging 64:ff9b::527:53ce
+Received ping reply from 64:ff9b::527:53ce, len 4, ttl 126, delay 78 ms 
+```
+
+Now set the LWM2M registration address using the NAT64 format:
 ```c
 #define LWM2M_SERVER_ADDRESS "coap://[64:ff9b::527:53ce]"
 ```
 
+Compile and flash your node.
 When you run a successful registration here you should see your device at the URL:
 http://leshan.eclipse.org
 
