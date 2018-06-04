@@ -11,16 +11,14 @@ After that compile and flash the node.
 
 Default security level is 5.
 
-
-0x00   | No security | | Data is not encrypted. Data authenticity is not validated.	
-0x01   | AES-CBC-MAC-32	| MIC-32	| Data is not encrypted. Data authenticity is validated.	
-0x02	AES-CBC-MAC-64	| MIC-64	| Data is not encrypted. Data authenticity is validated.	
-0x03	AES-CBC-MAC-128 | MIC-128	| Data is not encrypted. Data authenticity is validated.	
-0x04	AES-CTR		| ENC	| Data is encrypted. Data authenticity is not validated.	
-0x05	AES-CCM-32		AES-CCM-32	Data is encrypted. Data authenticity is validated.	
-0x06	AES-CCM-64		AES-CCM-64	Data is encrypted. Data authenticity is validated.	
-0x07	AES-CCM-128 
-AES-CCM-128   
-Data is encrypted. Data authenticity is validated.
-
+| Level  | Encryption     | Authentication | Description                                               |
+|--------|----------------|----------------|-----------------------------------------------------------|
+| 0x00   | No security    |                | Data is not encrypted. Data authenticity is not validated.|	
+| 0x01   | AES-CBC-MAC-32 | MIC-32	   | Data is not encrypted. Data authenticity is validated.    |
+| 0x02	 | AES-CBC-MAC-64 | MIC-64         | Data is not encrypted. Data authenticity is validated.    |
+| 0x03	 | AES-CBC-MAC-128| MIC-128        | Data is not encrypted. Data authenticity is validated.    |
+| 0x04	 | AES-CTR	  | ENC	           | Data is encrypted. Data authenticity is not validated.    |
+| 0x05	 | AES-CCM-32	  | AES-CCM-32     | Data is encrypted. Data authenticity is validated.        |
+| 0x06	 | AES-CCM-64	  | AES-CCM-64     | Data is encrypted. Data authenticity is validated.        |
+| 0x07	 | AES-CCM-128    | AES-CCM-128    | Data is encrypted. Data authenticity is validated.        |
 
