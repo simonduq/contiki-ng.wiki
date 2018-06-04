@@ -30,6 +30,18 @@ RPL status:
 
 If the `state` is `reachable`, it means the node is fully connected to the network.
 Find out the IPv6 of the RPL root, in the line that starts with `DAG:`.
+
+You can check the node's routing table via the shell command `routes`:
+```bash
+> routes
+Default route:
+-- fe80::212:4b00:14b5:ded4 (lifetime: infinite)
+No routing links
+```
+
+In RPL (here in non-storing mode), nodes only have a default route, which is their RPL preferred parent.
+All global IPv6 traffic is routed to the root and then to the final destination.
+
 You should now be able to ping any node in the network (even if over multiple hops), using its global IPv6 address.
 Try pinging the root:
 ```
