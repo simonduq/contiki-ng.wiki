@@ -31,11 +31,10 @@ First try the existing examples `examples/dev/button-hal` and `examples/dev/leds
 
 NB: the documentation on Contiki-NG processes and events can come handy: [doc:processes]
 
-
-
 # Contiki-NG tools
 
-We will now look into a number of tools provided by Contiki-NG:
+We will now look into a number of tools provided by Contiki-NG.
+From now on, you can either switch to the `libs/shell` example, or continue from the `hello-world` example (in this case, remove the `printf`, as the messages will get in the way).
 * [Logging](https://github.com/contiki-ng/contiki-ng/wiki/Tutorial:-Logging)
 * [NG shell](https://github.com/contiki-ng/contiki-ng/wiki/Tutorial:-Shell)
 * [RAM and ROM usage](https://github.com/contiki-ng/contiki-ng/wiki/Tutorial:-RAM-and-ROM-usage)
