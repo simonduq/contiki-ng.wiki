@@ -7,16 +7,10 @@ To set a different address, define `LWM2M_SERVER_ADDRESS` in the `project-conf.h
 #define LWM2M_SERVER_ADDRESS "coap://[fd00::1]"
 ```
 
-If you want to enable LWM2M bootstrapping you can set the following flag:
-```c
-#define REGISTER_WITH_LWM2M_BOOTSTRAP_SERVER 1
-```
-
-The node will then bootstrap via hard-coded server, and from there, obtain the server to actually register with.
-
 ## Registering with global LWM2M server via NAT64
-If you like to register with the demo server at Eclipse you can change the registration address in the code to the NAT64 format. Note: this requires your 6LoWPAN border router to have a NAT64 running on the same network (so that the IPv6 address is converted into an IPv4 address). You can use the Jool NAT64 for that (see [doc:ip64]).
-
+Let us register with the demo server at Eclipse.
+Even through our nodes only run IPv6, our border router has a NAT64 translator, providing access to the IPv4 Internet as well.
+Set the LWM2M registration address using the NAT64 format:
 ```c
 #define LWM2M_SERVER_ADDRESS "coap://[64:ff9b::527:53ce]"
 ```
