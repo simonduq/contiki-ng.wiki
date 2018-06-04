@@ -77,46 +77,6 @@ Let's take a look at CoAP and LWM2M:
 
 Let's write our own CoAP resource, that returns the current button counter. Start from `examples/coap/coap-example-server/resources`, add your own resource and implement it. Test it simply from your local machine.
 
-# Preparation for Home Assignment
-
-**Exercise: Modify Hello World**
-
-The basic hello world program just prints 'Hello World' and then terminates. Your task is now to modify the program so that it forever prints our Hello World every 2 seconds.
-For this you need to use some Contiki-NG constructs:
-* an "etimer" that you need to set and reset
-* you need to wait for an event (the event that the timer expires)
-
-Try to modify the hello world code and run it. Easiest is to compile to native.
-
-You can look at the [documentation](https://github.com/contiki-ng/contiki-ng/wiki) in the Contiki-NG wiki ([Processes and events](https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-Timers) and [timers](https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-Timers)) or modify some example code.
-
-If you get totally stuck, email Thiemo
-
-**UDP Communication**
-
-It might also be very helpful to read the [UDP communication](https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-UDP-communication)
-
-
-# Homework assignment
-
-As homework assignment, you will investigate end-to-end retransmissions in a lossy 6LoWPAN+RPL network.
-Your starting point is under `contiki-ng/smarter-home-assignment`, in particular the Cooja simulation file `simulation.csc`:
-![Cooja](https://contiki-ng.github.io/images/Cooja-SMARTER.png)
-
-The setup is a RPL network, and a UDP client (node 6) sending data to a UDP server (node 1) five hops away.
-The network environment is set up such as only 10% of the packets are received!
-This is an extremely adverse scenario, to better challenge the various reliability mechanisms in Contiki-NG.
-RPL will manage to build a network in spite of the losses, but UDP traffic, on the other end, suffers losses.
-This can be observed from the logs: some of the requests sent are never received.
-
-The assignment is twofold:
-1. Implement an end-to-end reliability mechanism on top of UDP. You will need to use ACKs or NACKs sent by the server to let the client know when retransmissions are needed. You can try different policies.
-2. Measure the performance of the baseline versus your reliable extension. Metrics of interest here are end-to-end packet delivery ratio (PDR) and end-to-end latency.
-
-NB: you may not change the MAC layer nor MAC-layer configuration.
-In particular, leave the number of MAC-layer retranmissions to 3.
-The focus here is on end-to-end reliability.
-
 [doc:toolchain-linux]: https://github.com/contiki-ng/contiki-ng/wiki/Toolchain-installation-on-Linux
 [doc:toolchain-osx]: https://github.com/contiki-ng/contiki-ng/wiki/Toolchain-installation-on-OS-X
 [doc:docker]: https://github.com/contiki-ng/contiki-ng/wiki/Docker
