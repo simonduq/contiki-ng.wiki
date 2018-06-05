@@ -7,7 +7,7 @@ As a development environment, you can use the virtual machine image we provide o
 
 Before starting, make sure to pull the latest version of the tutorial branch, with, from the `contiki-ng` directory:
 ```bash
-$git pull
+$ git pull
 ```
 
 In this tutorial, we will be exploring different development tools:
