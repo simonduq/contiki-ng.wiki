@@ -99,9 +99,15 @@ but support pressure sensor BMP 280, LEDs, and buttons. To build for it use TARG
 There is one platform specific example that will read some air pressure sensor and blink the LEDs.
 The example is at examples/platform-specific/efr32tb/
 
-
-
 You can also run the LWM2M examples to read out data, but in that case you will need to register with a LWM2M server.
+
+Since we have a NAT64 you can register with the global Leshan server at:
+
+http://leshan.eclipse.org
+
+Use the following in the examples-ipso-object.c
+
+    #define LWM2M_SERVER_ADDRESS "coap://[64:ff9b::527:53ce]"
 
 
 
