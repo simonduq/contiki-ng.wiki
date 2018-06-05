@@ -87,3 +87,21 @@ Let's write our own CoAP resource, that returns the current button counter. Star
 [doc:docker]: https://github.com/contiki-ng/contiki-ng/wiki/Docker
 [doc:udp-communication]: https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-UDP-communication
 [doc:processes]: https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-Processes-and-events
+
+
+# Hackathon - Firefly or Thunderboard Sense 2
+
+## Thunderboard Sense 2
+
+The Thunderboard sense 2 is a platform with lots of sensors and LEDs. The Contiki-NG port is not yet complete
+but support pressure sensor BMP 280, LEDs, and buttons. To build for it use TARGET=efr32tb and PLATFORM=sense2.
+
+There is one platform specific example that will read some air pressure sensor and blink the LEDs.
+The example is at examples/platform-specific/efr32tb/
+
+
+
+You can also run the LWM2M examples to read out data, but in that case you will need to register with a LWM2M server.
+
+
+
