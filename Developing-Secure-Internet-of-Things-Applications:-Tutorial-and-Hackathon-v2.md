@@ -57,7 +57,7 @@ Can you ping them?
 We now turn our attention to the IPv6 stack:
 * [IPv6 ping (link-local)](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-IPv6-Ping)
 * [Connecting to a RPL network](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-RPL)
-* [Connecting to a secure RPL network](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-RPL-Secure)
+* [Connecting to a RPL network with link-layer security](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-RPL-Secure)
 
 **Exercise**
 
