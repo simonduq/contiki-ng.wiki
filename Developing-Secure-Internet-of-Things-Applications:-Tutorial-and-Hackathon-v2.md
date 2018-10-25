@@ -52,7 +52,7 @@ What happens if you set it to a large number, say, 100?
 2. Using the shell, find out the IPv6 address of your neighbors.
 Can you ping them?
 
-# Contiki-NG networking: IPv6 and RPL
+# Contiki-NG networking: IPv6 and RPL (with link layer security)
 
 We now turn our attention to the IPv6 stack:
 * [IPv6 ping (link-local)](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-IPv6-Ping)
@@ -72,7 +72,7 @@ static uip_ip6addr_t allnodes_ipaddr;
 uip_create_linklocal_allnodes_mcast(&allnodes_ipaddr);
 ```
 
-# Contiki-NG networking: upper layers
+# Contiki-NG networking: upper layers (application layer security)
 
 Let's take a look at CoAP and LWM2M:
 * [CoAP server and client](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-CoAP)
