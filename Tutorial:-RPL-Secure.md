@@ -2,7 +2,7 @@ We will now look at connecting to a secure network running RPL and link-layer se
 In the room, we are running another RPL network with IEEE 802.15.4 PAN-ID `0xABBC` and IPv6 prefix `fd02::1/64`.
 You will connect to this network, providing your node with connectivity to the Internet as well as to other nodes in the room.
 
-In this tutorial you will add link-layer security to your `project-conf.h` file. If your project does not already have such a file, create a new one, in your project directory. In your `project-conf.h` file, add:
+In this tutorial you will add link-layer security to your `project-conf.h` file. If your project does not already have such a file, create a new one, in your project directory (and clean your build with `make distclean`). In your `project-conf.h` file, add:
 
      #define LLSEC802154_CONF_ENABLED 1
 
