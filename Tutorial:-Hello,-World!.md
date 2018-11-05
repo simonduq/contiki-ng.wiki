@@ -54,7 +54,7 @@ Hello, world
 
 # Tips
 
-You can also check your configuration, target, board etc. with `viewconf`:
+You can check your configuration, target, board etc. with `viewconf`:
 ```
 $ make viewconf
 using saved target 'zoul'
