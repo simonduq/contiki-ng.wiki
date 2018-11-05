@@ -47,7 +47,7 @@ You should get the following output (boot messages might not show up, unless you
 [INFO: Main      ]  MAC: CSMA
 [INFO: Main      ] Link-layer address 0012.4b00.060d.b200
 [INFO: Main      ] Tentative link-local IPv6 address fe80::212:4b00:60d:b200
-[INFO: Zoul      ] Zolertia Firefly revision B platform
+[INFO: Zoul      ] Zolertia Firefly revision A platform
 Hello, world
 Hello, world
 ```
@@ -60,7 +60,7 @@ $ make viewconf
 using saved target 'zoul'
 ----------------- Make variables: --------------
 ##### "TARGET": ________________________________ zoul
-##### "BOARD": _________________________________ remote-revb
+##### "BOARD": _________________________________ remote-reva
 ##### "MAKE_MAC": ______________________________ MAKE_MAC_CSMA
 ##### "MAKE_NET": ______________________________ MAKE_NET_IPV6
 ##### "MAKE_ROUTING": __________________________ MAKE_ROUTING_RPL_LITE
