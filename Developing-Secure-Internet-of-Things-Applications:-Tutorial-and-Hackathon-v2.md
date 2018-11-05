@@ -28,7 +28,7 @@ export BOARD=firefly-reva
 * Native node: you will run Contiki-NG as a native Unix process, for simple testing of the network stack.
 * Cooja simulation: you will use the Cooja network simulator to run networks without the need to program any physical device.
 
-# Getting started
+# Getting Started
 
 First, run the `hello-world` example, on real devices, native node, and Cooja:
 * [Hello, World!](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-Hello,-World!)
@@ -45,7 +45,7 @@ First try the existing examples `examples/dev/button-hal` and `examples/dev/leds
 
 NB: the documentation on Contiki-NG processes and events can come handy: [doc:processes]
 
-# Contiki-NG tools
+# Contiki-NG Tools
 
 We will now look into a number of tools provided by Contiki-NG.
 From now on, you can either switch to the `examples/libs/shell` example, or continue from the `hello-world` example (in this case, remove the `printf("Hello, world\n");`, as the messages will get in the way).
