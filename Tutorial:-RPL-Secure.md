@@ -18,6 +18,12 @@ First see if the node joins the border router or not. If it joins - you are luck
     Setting ASCII key.
     ...
 
+Also remember to set the correct PAN id:
+
+     > radio set-canid 0xabbc
+     Set PAN ID to 0xabbc
+     ...
+
 After a while the node should get into the RPL network as the key is now correct.
 
 ## Security level of 802.15.4
@@ -32,5 +38,4 @@ After a while the node should get into the RPL network as the key is now correct
 | 0x05	 | AES-CCM-32	  | AES-CCM-32     | Data is encrypted. Data authenticity is validated.        |
 | 0x06	 | AES-CCM-64	  | AES-CCM-64     | Data is encrypted. Data authenticity is validated.        |
 | 0x07	 | AES-CCM-128    | AES-CCM-128    | Data is encrypted. Data authenticity is validated.        |
-
 
