@@ -3,7 +3,7 @@ We will continue here from our example with shell enabled (see [tutorial:shell])
 Here we look at ping between hardware nodes.
 Team up with someone, compile the project, and program your nodes.
 
-Log in to one of the nodes (e.g. `make TARGET=zoul MOTES=/dev/ttyUSB0 login`), and get its link-local IPv6 address via the shell:
+Log in to one of the nodes (e.g. `make PORT=/dev/ttyUSB0 login`), and get its link-local IPv6 address via the shell:
 ```
 > ip-addr
 Node IPv6 addresses:
@@ -17,7 +17,7 @@ Pinging fe80::212:4b00:616:fc4
 Received ping reply from fe80::212:4b00:616:fc4, len 4, ttl 64, delay 31 ms
 ```
 
-If you enable INFO logs on your need (e.g., by typing `log ipv6 3` into the shell), you will see more information. On the source host side:
+If you enable INFO logs, you will see more information. On the source host side:
 ```
 > ping fe80::212:4b00:616:fc4
 Pinging fe80::212:4b00:616:fc4
