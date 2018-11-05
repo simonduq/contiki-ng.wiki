@@ -17,7 +17,7 @@ Pinging fe80::212:4b00:616:fc4
 Received ping reply from fe80::212:4b00:616:fc4, len 4, ttl 64, delay 31 ms
 ```
 
-If you enable IPv6 INFO logs (set `#define LOG_CONF_LEVEL_IPV6 LOG_LEVEL_NONE` in your `project-conf.h`), you will see more information. On the source host side:
+If you enable IPv6 INFO logs (set `#define LOG_CONF_LEVEL_IPV6 LOG_LEVEL_INFO` in your `project-conf.h`), you will see more information. On the source host side:
 ```
 > ping fe80::212:4b00:616:fc4
 Pinging fe80::212:4b00:616:fc4
