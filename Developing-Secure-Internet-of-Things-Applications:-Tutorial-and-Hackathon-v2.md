@@ -34,17 +34,6 @@ First, run the `hello-world` example, on real devices, native node, and Cooja:
 * [Hello, World!](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-Hello,-World!)
 * [Cooja: getting started](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-Running-Contiki%E2%80%90NG-in-Cooja)
 
-**Exercise**
-
-Let's play with buttons and LEDs.
-The Firefly has a user button (there are two buttons, one that resets the node marked with `RESET`, the other one marked with `USER`) and an RGB LED.
-First try the existing examples `examples/dev/button-hal` and `examples/dev/leds`.
-
-1. From the two examples above, write your own that counts button presses, and sets the LED to the value in the counter.
-2. Extend your code such as whenever holding the button for 2s, the counter is reset.
-
-NB: the documentation on Contiki-NG processes and events can come handy: [doc:processes]
-
 # Contiki-NG Tools
 
 We will now look into a number of tools provided by Contiki-NG.
@@ -70,12 +59,9 @@ We now turn our attention to the IPv6 stack:
 
 **Exercise**
 
-1. Ask a teammate to check their node's global IPv6 addresses, both link-local (starts in `fe80`) and global.
+Ask a teammate to check their node's global IPv6 addresses, both link-local (starts in `fe80`) and global.
 Try pinging the node through both addresses.
 Do you see any difference? Can you explain?
-2. Advanced: Let's now extend our button-LED counter example to now have the button trigger the LED on all neighbors in range. We will implement that over UDP. Take a look at the UDP API at [doc:udp-communication].
-Our protocol is simple: we use UDP port 6060, and the payload is one byte.
-To create a multicast address that all IPv6 nodes already listen to, use:
 ```
 static uip_ip6addr_t allnodes_ipaddr;
 uip_create_linklocal_allnodes_mcast(&allnodes_ipaddr);
@@ -87,18 +73,28 @@ Let's take a look at CoAP and LWM2M:
 * [CoAP server and client](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-CoAP)
 * [LWM2M and DTLS security](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-LWM2M-and-IPSO-Objects)
 
-**Exercise**
+# Hackathon
+
+## Timer and Events
+
+Let's play with buttons and LEDs.
+The Firefly has a user button (there are two buttons, one that resets the node marked with `RESET`, the other one marked with `USER`) and an RGB LED.
+First try the existing examples `examples/dev/button-hal` and `examples/dev/leds`.
+
+1. From the two examples above, write your own that counts button presses, and sets the LED to the value in the counter.
+2. Extend your code such as whenever holding the button for 2s, the counter is reset.
+
+NB: the documentation on Contiki-NG processes and events can come handy: [doc:processes]
+
+## UDP Communication
+
+Let's now extend our button-LED counter example to now have the button trigger the LED on all neighbors in range. We will implement that over UDP. Take a look at the UDP API at [doc:udp-communication].
+Our protocol is simple: we use UDP port 6060, and the payload is one byte.
+To create a multicast address that all IPv6 nodes already listen to, use:
+
+## CoAP
 
 Let's write our own CoAP resource, that returns the current button counter. Start from `examples/coap/coap-example-server/resources`, add your own resource and implement it. Test it simply from your local machine.
-
-[doc:toolchain-linux]: https://github.com/contiki-ng/contiki-ng/wiki/Toolchain-installation-on-Linux
-[doc:toolchain-osx]: https://github.com/contiki-ng/contiki-ng/wiki/Toolchain-installation-on-OS-X
-[doc:docker]: https://github.com/contiki-ng/contiki-ng/wiki/Docker
-[doc:udp-communication]: https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-UDP-communication
-[doc:processes]: https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-Processes-and-events
-
-
-# Hackathon
 
 ## Thunderboard Sense 2
 
@@ -110,13 +106,16 @@ The example is at `examples/platform-specific/efr32tb/`
 
 You can also run the LWM2M examples to read out data, but in that case you will need to register with a LWM2M server.
 
-Since we have a NAT64 you can register with the global Leshan server at:
-
-http://leshan.eclipse.org
+Since we have a NAT64 you can register with the global Leshan server at: http://leshan.eclipse.org
 
 Use the following in the `examples-ipso-object.c`
+```c
+#define LWM2M_SERVER_ADDRESS "coap://[64:ff9b::527:53ce]"
+```
 
-    #define LWM2M_SERVER_ADDRESS "coap://[64:ff9b::527:53ce]"
 
-
-
+[doc:toolchain-linux]: https://github.com/contiki-ng/contiki-ng/wiki/Toolchain-installation-on-Linux
+[doc:toolchain-osx]: https://github.com/contiki-ng/contiki-ng/wiki/Toolchain-installation-on-OS-X
+[doc:docker]: https://github.com/contiki-ng/contiki-ng/wiki/Docker
+[doc:udp-communication]: https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-UDP-communication
+[doc:processes]: https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-Processes-and-events
