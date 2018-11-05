@@ -1,7 +1,8 @@
 This tutorial will show you how to set up a Contiki-NG node that runs a CoAP server as well as a shell client (see [doc:coap]).
 
 Let us use the example under `examples/coap/coap-examples-server`.
-Compile it and program your device with it.
+Add the shell (insert `MODULES += os/services/shell` in the `Makefile` and then run `make distclean`).
+Compile the example and program your device with it.
 Team up with someone who is also at this stage, so that you can interact with their CoAP device.
 ```bash
 $ make coap-example-server.upload PORT=/dev/ttyUSB0
