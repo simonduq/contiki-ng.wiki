@@ -103,7 +103,7 @@ Let's write our own CoAP resource, that returns the current button counter. Star
 ## Thunderboard Sense 2
 
 The Thunderboard Sense 2 is a platform with lots of sensors and LEDs. The Contiki-NG port is not yet complete
-but support pressure sensor BMP 280, LEDs, and buttons. To build for it use `TARGET=efr32tb` and `PLATFORM=sense2`.
+but support pressure sensor BMP 280, LEDs, and buttons. To build for it use `TARGET=efr32tb` and `BOARD=sense2`.
 
 There is one platform specific example that will read some air pressure sensor and blink the LEDs.
 The example is at `examples/platform-specific/efr32tb/`
