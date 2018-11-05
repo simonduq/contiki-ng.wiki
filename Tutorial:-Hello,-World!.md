@@ -60,7 +60,7 @@ $ make viewconf
 using saved target 'zoul'
 ----------------- Make variables: --------------
 ##### "TARGET": ________________________________ zoul
-##### "BOARD": _________________________________ remote-reva
+##### "BOARD": _________________________________ firefly-reva
 ##### "MAKE_MAC": ______________________________ MAKE_MAC_CSMA
 ##### "MAKE_NET": ______________________________ MAKE_NET_IPV6
 ##### "MAKE_ROUTING": __________________________ MAKE_ROUTING_RPL_LITE
