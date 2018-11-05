@@ -61,7 +61,7 @@ What happens if you set it to a large number, say, 100?
 2. Using the shell, find out the IPv6 address of your neighbors.
 Can you ping them?
 
-# Contiki-NG networking: IPv6 and RPL (with link layer security)
+# IPv6 Networking and Link-layer Security
 
 We now turn our attention to the IPv6 stack:
 * [IPv6 ping (link-local)](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-IPv6-Ping)
