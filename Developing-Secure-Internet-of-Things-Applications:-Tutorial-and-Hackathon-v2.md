@@ -3,7 +3,16 @@ This tutorial is for the event "Developing Secure Internet of Things Application
 # Setup
 
 This tutorial will get you started with Contiki-NG, both systems and networking aspects.
-As a development environment, you can use the virtual machine image we provide on a USB stick, or run everything natively on Linux ([doc:toolchain-linux]) or OSX ([doc:toolchain-osx]), or use the Docker image ([doc:docker]).
+As a development environment, you can use the virtual machine image we provide, or run everything natively on Linux ([doc:toolchain-linux]) or OSX ([doc:toolchain-osx]), or use the Docker image ([doc:docker]).
+
+If you run natively or with Docker, you will need to clone the Contiki-NG branch we use for this tutorial.
+From the directory of your choice, e.g. your home directory:
+```bash
+$ git clone git@github.com:simonduq/contiki-ng.git
+$ cd contiki-ng
+$ git submodule update --init --recursive
+$ git checkout tutorial/secure-iot-v2
+```
 
 Before starting, make sure to pull the latest version of the tutorial branch, with, from the `contiki-ng` directory:
 ```bash
