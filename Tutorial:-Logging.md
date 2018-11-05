@@ -1,6 +1,6 @@
 Contiki-NG provides per-module, per-level logging, documented here: [doc:logging].
 
-First, we will customize the configuration of the `hello-world` example. As described in [doc:configuration], create a file called `project-conf.h` in the project directory, and **clean all build artifacts** (e.g. `make distclean`). In this file, define a number of log levels, such as:
+First, we will customize the configuration of the `hello-world` example. As described in [doc:configuration], create a file called `project-conf.h` in the project directory. In this file, define a number of log levels, such as:
 ```c
 #define LOG_CONF_LEVEL_IPV6                        LOG_LEVEL_DBG
 #define LOG_CONF_LEVEL_RPL                         LOG_LEVEL_DBG
@@ -8,6 +8,11 @@ First, we will customize the configuration of the `hello-world` example. As desc
 #define LOG_CONF_LEVEL_TCPIP                       LOG_LEVEL_DBG
 #define LOG_CONF_LEVEL_MAC                         LOG_LEVEL_DBG
 #define LOG_CONF_LEVEL_FRAMER                      LOG_LEVEL_DBG
+```
+
+As you have added a new `project-conf.h` file, you need to clean:
+```
+$ make distclean
 ```
 
 After compiling and logging in to the node, you will get logs such as:
