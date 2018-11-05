@@ -37,7 +37,7 @@ First, run the `hello-world` example, on real devices, native node, and Cooja:
 **Exercise**
 
 Let's play with buttons and LEDs.
-The Firefly has a user button (there are two buttons, one that resets the node, the other one marked with `USER`) and an RGB LED.
+The Firefly has a user button (there are two buttons, one that resets the node marked with `RESET`, the other one marked with `USER`) and an RGB LED.
 First try the existing examples `examples/dev/button-hal` and `examples/dev/leds`.
 
 1. From the two examples above, write your own that counts button presses, and sets the LED to the value in the counter.
