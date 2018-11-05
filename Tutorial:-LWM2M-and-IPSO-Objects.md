@@ -16,16 +16,6 @@ To enable bootstrapping, set the following flag:
 #define REGISTER_WITH_LWM2M_BOOTSTRAP_SERVER 1
 ```
 
-In order to get anything registered you will need to setup a 6LoWPAN network with a border-router on an prefix and interface address such as `fd00::1/64` (see [tutorial:rpl-br]).
-Then also make sure that your LWM2M server is started and is listening on this interface (the tun interface corresponding to the 6LoWPAN network).
-Another option is to set up a globally routable IPv6 network so that you can register with any IPv6 enabled LWM2M server.
-
-To setup a Leshan LWM2M server on the computer that runs the border router, try this:
-```bash
-$ wget https://hudson.eclipse.org/leshan/job/leshan/lastSuccessfulBuild/artifact/leshan-server-demo.jar
-$ java -jar ./leshan-server-demo.jar
-```
-
 To access the demo server go to http://localhost:8080 and you should see the registration page of the Leshan server.
 If everything is set up correctly, your device should show up on the Leshan server's device list.
 
