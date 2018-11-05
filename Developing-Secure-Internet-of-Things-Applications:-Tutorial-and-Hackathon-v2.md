@@ -28,13 +28,15 @@ export BOARD=firefly-reva
 * Native node: you will run Contiki-NG as a native Unix process, for simple testing of the network stack.
 * Cooja simulation: you will use the Cooja network simulator to run networks without the need to program any physical device.
 
-# Getting Started
+# Tutorial
+
+## Getting Started
 
 First, run the `hello-world` example, on real devices, native node, and Cooja:
 * [Hello, World!](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-Hello,-World!)
 * [Cooja: getting started](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-Running-Contiki%E2%80%90NG-in-Cooja)
 
-# Contiki-NG Tools
+## Contiki-NG Tools
 
 We will now look into a number of tools provided by Contiki-NG.
 From now on, you can either switch to the `examples/libs/shell` example, or continue from the `hello-world` example (in this case, remove the `printf("Hello, world\n");`, as the messages will get in the way).
@@ -50,7 +52,7 @@ What happens if you set it to a large number, say, 100?
 2. Using the shell, find out the IPv6 address of your neighbors.
 Can you ping them?
 
-# IPv6 Networking and Link-layer Security
+## IPv6 Networking and Link-layer Security
 
 We now turn our attention to the IPv6 stack:
 * [IPv6 ping (link-local)](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-IPv6-Ping)
@@ -63,7 +65,7 @@ Ask a teammate to check their node's global IPv6 addresses, both link-local (sta
 Try pinging the node through both addresses.
 Do you see any difference? Can you explain?
 
-# LWM2M/CoAP and Application-layer Security
+## LWM2M/CoAP and Application-layer Security
 
 Let's take a look at CoAP and LWM2M:
 * [CoAP server and client](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-CoAP)
