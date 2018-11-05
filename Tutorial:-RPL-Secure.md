@@ -20,7 +20,7 @@ First see if the node joins the border router or not. If it joins - you are luck
 
 Also remember to set the correct PAN id:
 
-     > radio set-canid 0xabbc
+     > radio set-panid 0xabbc
      Set PAN ID to 0xabbc
      ...
 
@@ -38,4 +38,16 @@ After a while the node should get into the RPL network as the key is now correct
 | 0x05	 | AES-CCM-32	  | AES-CCM-32     | Data is encrypted. Data authenticity is validated.        |
 | 0x06	 | AES-CCM-64	  | AES-CCM-64     | Data is encrypted. Data authenticity is validated.        |
 | 0x07	 | AES-CCM-128    | AES-CCM-128    | Data is encrypted. Data authenticity is validated.        |
+
+# Configuring a Native Border Router for LLSEC
+
+If you want to set-up your own border-router to make use of the configuration described above you
+can change the project-conf.h with the following (add these lines):
+
+
+    #define LLSEC802154_CONF_ENABLED 1
+    #define IEEE802154_CONF_PANID     0xabbc
+
+    #define CSMA_CONF_LLSEC_DEFAULT_KEY0 \
+      {'0','1','2','3','4','5','6','7','8','9','a','b','c','d','e','f'}
 
