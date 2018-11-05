@@ -31,8 +31,8 @@ export BOARD=firefly-reva
 # Getting started
 
 First, run the `hello-world` example, on real devices, native node, and Cooja:
-* [Hello, World!](https://github.com/contiki-ng/contiki-ng/wiki/Tutorial:-Hello,-World!)
-* [Cooja: getting started](https://github.com/contiki-ng/contiki-ng/wiki/Tutorial:-Running-Contiki%E2%80%90NG-in-Cooja)
+* [Hello, World!](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-Hello,-World!)
+* [Cooja: getting started](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-Running-Contiki%E2%80%90NG-in-Cooja)
 
 **Exercise**
 
@@ -49,9 +49,9 @@ NB: the documentation on Contiki-NG processes and events can come handy: [doc:pr
 
 We will now look into a number of tools provided by Contiki-NG.
 From now on, you can either switch to the `examples/libs/shell` example, or continue from the `hello-world` example (in this case, remove the `printf`, as the messages will get in the way).
-* [Logging](https://github.com/contiki-ng/contiki-ng/wiki/Tutorial:-Logging)
-* [NG shell](https://github.com/contiki-ng/contiki-ng/wiki/Tutorial:-Shell)
-* [RAM and ROM usage](https://github.com/contiki-ng/contiki-ng/wiki/Tutorial:-RAM-and-ROM-usage)
+* [Logging](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-Logging)
+* [NG shell](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-Shell)
+* [RAM and ROM usage](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-RAM-and-ROM-usage)
 
 **Exercise**
 
@@ -85,7 +85,7 @@ uip_create_linklocal_allnodes_mcast(&allnodes_ipaddr);
 
 Let's take a look at CoAP and LWM2M:
 * [CoAP server and client](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-CoAP)
-* [LWM2M and DTLS security](https://github.com/contiki-ng/contiki-ng/wiki/Tutorial:-LWM2M-and-IPSO-Objects)
+* [LWM2M and DTLS security](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-LWM2M-and-IPSO-Objects)
 
 **Exercise**
 
