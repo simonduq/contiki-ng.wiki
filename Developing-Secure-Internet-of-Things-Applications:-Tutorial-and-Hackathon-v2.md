@@ -81,7 +81,7 @@ static uip_ip6addr_t allnodes_ipaddr;
 uip_create_linklocal_allnodes_mcast(&allnodes_ipaddr);
 ```
 
-# Contiki-NG networking: upper layers (application layer security)
+# LWM2M/CoAP and Application-layer Security
 
 Let's take a look at CoAP and LWM2M:
 * [CoAP server and client](https://github.com/simonduq/contiki-ng/wiki/Tutorial:-CoAP)
