@@ -8,7 +8,7 @@ $ make coap-example-server.upload PORT=/dev/ttyUSB0
 ```
 
 CoAP nodes expose a list of their resources under `.well-known/core`.
-We will use the shell to ping a node from another one.
+We will use the shell to query a node from another one.
 From one of the node's shell interface, try:
 ```
 > coap get coap://[fd00::212:4b00:14b5:ee9a]:5683 .well-known/core
