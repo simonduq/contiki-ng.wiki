@@ -54,16 +54,6 @@ Hello, world
 
 # Tips
 
-Note that you can use `savetarget` so save a given target and board, so you do no longer have to specify it every single time you call make (see doc:build-system):
-```
-$ make TARGET=zoul BOARD=remote-revb savetarget
-```
-
-Next times you type use make, you should see the message:
-```
-using saved target 'zoul'
-```
-
 You can also check your configuration, target, board etc. with `viewconf`:
 ```
 $ make viewconf
