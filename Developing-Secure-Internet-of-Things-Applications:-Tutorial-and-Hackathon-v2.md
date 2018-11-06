@@ -8,7 +8,7 @@ As a development environment, you can use the virtual machine image we provide, 
 If you run natively or with Docker, you will need to clone the Contiki-NG branch we use for this tutorial.
 From the directory of your choice, e.g. your home directory:
 ```bash
-$ git clone git@github.com:simonduq/contiki-ng.git
+$ git clone https://github.com/simonduq/contiki-ng.git
 $ cd contiki-ng
 $ git submodule update --init --recursive
 $ git checkout tutorial/secure-iot-v2
