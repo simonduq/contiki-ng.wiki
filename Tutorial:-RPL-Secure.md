@@ -44,10 +44,10 @@ After a while the node should get into the RPL network as the key is now correct
 If you want to set-up your own border-router to make use of the configuration described above you
 can change the project-conf.h with the following (add these lines):
 
+```c
+#define LLSEC802154_CONF_ENABLED 1
+#define IEEE802154_CONF_PANID     0xabbc
 
-    #define LLSEC802154_CONF_ENABLED 1
-    #define IEEE802154_CONF_PANID     0xabbc
-
-    #define CSMA_CONF_LLSEC_DEFAULT_KEY0 \
+#define CSMA_CONF_LLSEC_DEFAULT_KEY0 \
       {'0','1','2','3','4','5','6','7','8','9','a','b','c','d','e','f'}
-
+```
