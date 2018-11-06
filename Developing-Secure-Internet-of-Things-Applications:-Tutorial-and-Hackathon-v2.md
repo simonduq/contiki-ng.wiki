@@ -106,6 +106,8 @@ but support pressure sensor BMP 280, LEDs, and buttons. To build for it use `TAR
 There is one platform specific example that will read some air pressure sensor and blink the LEDs.
 The example is at `examples/platform-specific/efr32tb/`
 
+The example also provide some additional shell commands for reading out sensor data, and setting color of the RGB LEDs. Try to take a look into the efr-cmds.c file to see what the commands really do.
+
 You can also run the LWM2M examples to read out data, but in that case you will need to register with a LWM2M server.
 
 Since we have a NAT64 you can register with the global Leshan server at: http://leshan.eclipse.org
@@ -115,6 +117,12 @@ Use the following in the `examples-ipso-object.c`
 #define LWM2M_SERVER_ADDRESS "coap://[64:ff9b::527:53ce]"
 ```
 
+## Suggested hackathon tasks
+
+Add your own command to either the regular command list of the shell or to the EFR32 command list. Suggested commands: make an rgb led command to control some automatic dimming and re-coloring of the LEDS or extend the sensor command to also read out the UV sensor value of the light sensor.
+
+Add another IPSO object to the LwM2M demo application - for example control of the RGB-leds or additional
+sensor (possibly the UV value). See examples/lwm2m-ipso-object/arch folder for platform specific IPSO objects.
 
 [doc:toolchain-linux]: https://github.com/contiki-ng/contiki-ng/wiki/Toolchain-installation-on-Linux
 [doc:toolchain-osx]: https://github.com/contiki-ng/contiki-ng/wiki/Toolchain-installation-on-OS-X
