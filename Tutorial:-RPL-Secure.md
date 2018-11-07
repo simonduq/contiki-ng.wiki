@@ -18,6 +18,10 @@ First see if the node joins the border router or not. If it joins - you are luck
     Setting ASCII key.
     ...
 
+To see your PAN id, type:
+     > radio
+     RADIO channel: 26, PAN ID: 0xabbc
+
 Also remember to set the correct PAN id:
 
      > radio set-panid 0xabbc
