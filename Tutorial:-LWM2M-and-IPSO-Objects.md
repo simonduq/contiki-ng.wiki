@@ -59,6 +59,7 @@ configure the same security Identity and keys in the Leshan server. Remember to 
 <img src="https://github.com/contiki-ng/contiki-ng/wiki/images/leshan-security.png" alt="Security configuration.">
 
 Note: if you do not know the endpoint name you can run in non-secure mode first to see the name of the endpoint.
+The security key in hex: 73656372657450534b.
 
 ## References
 Here are some references to used standards and LWM2M servers.
