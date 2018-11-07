@@ -21,7 +21,7 @@ First see if the node joins the border router or not. If it joins - you are luck
 To see your PAN id, type:
 
      > radio
-     RADIO channel: 26, PAN ID: 0xabbc
+     RADIO channel: 26, PAN ID: 0xabba
 
 Also remember to set the correct PAN id:
 
