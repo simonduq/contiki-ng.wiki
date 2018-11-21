@@ -126,7 +126,7 @@ sensor (possibly the UV value). See examples/lwm2m-ipso-object/arch folder for p
 
 # Acknowledgements
 
-This tutorial was sponsored by VINNOVA, Sweden's Innovation Agency.
+This tutorial was partly sponsored by VINNOVA, Sweden's Innovation Agency.
 
 <img src="https://fpx.se/wp-content/uploads/2017/05/Vinnova_RGB_ram.jpg" width="500">
 
