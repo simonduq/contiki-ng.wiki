@@ -124,6 +124,12 @@ Add your own command to either the regular command list of the shell or to the E
 Add another IPSO object to the LwM2M demo application - for example control of the RGB-leds or additional
 sensor (possibly the UV value). See examples/lwm2m-ipso-object/arch folder for platform specific IPSO objects.
 
+# Acknowledgements
+
+This tutorial was sponsored by VINNOVA, Sweden's Innovation Agency.
+
+<img src="https://fpx.se/wp-content/uploads/2017/05/Vinnova_RGB_ram.jpg" width="500">
+
 [doc:toolchain-linux]: https://github.com/contiki-ng/contiki-ng/wiki/Toolchain-installation-on-Linux
 [doc:toolchain-osx]: https://github.com/contiki-ng/contiki-ng/wiki/Toolchain-installation-on-OS-X
 [doc:docker]: https://github.com/contiki-ng/contiki-ng/wiki/Docker
